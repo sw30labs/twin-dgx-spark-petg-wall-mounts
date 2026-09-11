@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+*.stl binary
+*.3mf binary
+*.glb binary
+*.png binary
+*.pdf binary
+
+docs/*.html linguist-generated
+docs/*.json linguist-generated
+docs/*.glb linguist-vendored
+print/*.stl linguist-vendored
+print/*.3mf linguist-vendored

@@ -1,0 +1,184 @@
+{
+  "slicer": "Bambu Studio 02.08.02.61",
+  "printer": "Bambu Lab H2S, 0.4 mm nozzle",
+  "filament": "Generic PETG; 1.27 g/cm\u00b3 density",
+  "settings": {
+    "layer_height_mm": 0.2,
+    "wall_loops": 6,
+    "infill": "40% gyroid",
+    "top_layers": 6,
+    "bottom_layers": 6,
+    "supports": false,
+    "bed": "Textured PEI"
+  },
+  "parts": {
+    "00_fan_fit_coupon": {
+      "label": "Fan fit coupon",
+      "quantity_for_pair": 1,
+      "grams": 15.998181343078613,
+      "seconds": 1959.6656494140625,
+      "layers": 10,
+      "dimensions_mm": [
+        132.0,
+        132.0,
+        2.0
+      ],
+      "stl_sha256": "bad5bde04d201d85b9c893509afc2c00dbd9876520f1fd907a546b64841df972",
+      "slice_result": "Success; no model warnings"
+    },
+    "00_fit_female": {
+      "label": "Peg fit coupon, female",
+      "quantity_for_pair": 1,
+      "grams": 4.392510414123535,
+      "seconds": 1310.6925048828125,
+      "layers": 60,
+      "dimensions_mm": [
+        26.0,
+        26.0,
+        12.0
+      ],
+      "stl_sha256": "928322840bf4e09dca319db1a65b7c934f489771d4ab39cedf37f5b1c971d758",
+      "slice_result": "Success; no model warnings"
+    },
+    "00_fit_male": {
+      "label": "Peg fit coupon, male",
+      "quantity_for_pair": 1,
+      "grams": 2.753598690032959,
+      "seconds": 845.5521850585938,
+      "layers": 55,
+      "dimensions_mm": [
+        26.0,
+        26.0,
+        11.0
+      ],
+      "stl_sha256": "5e8a6697b09a24694714abde6568b88ca757dfd1bbae95b5c4cf8a520c571ba6",
+      "slice_result": "Success; no model warnings"
+    },
+    "00_upper_corner_coupon": {
+      "label": "Upper-corner coupon",
+      "quantity_for_pair": 1,
+      "grams": 3.7161405086517334,
+      "seconds": 853.3055419921875,
+      "layers": 30,
+      "dimensions_mm": [
+        30.0,
+        30.0,
+        6.0
+      ],
+      "stl_sha256": "618e16d7a9db3838342a1ec9f19bbc224676f7604ad3599d15ade86cb98667a0",
+      "slice_result": "Success; no model warnings"
+    },
+    "01_left_wall_bracket_print_two": {
+      "label": "Left wall bracket",
+      "quantity_for_pair": 2,
+      "grams": 295.84539794921875,
+      "seconds": 33629.26953125,
+      "layers": 220,
+      "dimensions_mm": [
+        240.0,
+        320.0,
+        44.0
+      ],
+      "stl_sha256": "fd0d26b1d669e8de3bc482a916bffcea450e884327e31128d88e54d5945ad83b",
+      "slice_result": "Success; no model warnings"
+    },
+    "02_right_wall_bracket_print_two": {
+      "label": "Right wall bracket",
+      "quantity_for_pair": 2,
+      "grams": 295.82989501953125,
+      "seconds": 33565.328125,
+      "layers": 220,
+      "dimensions_mm": [
+        240.0,
+        320.0,
+        44.0
+      ],
+      "stl_sha256": "9073718c1691a27e30f97e3c1cc75e51f9f70448b16017d8705462ea07b6c891",
+      "slice_result": "Success; no model warnings"
+    },
+    "03_base_print_two": {
+      "label": "Base with 20 mm beams",
+      "quantity_for_pair": 2,
+      "grams": 269.9776306152344,
+      "seconds": 30480.76953125,
+      "layers": 230,
+      "dimensions_mm": [
+        190.0,
+        320.0,
+        46.0
+      ],
+      "stl_sha256": "3d73186fdc944f74452ff2e760c351bbfde860793acd6a3f4323f474a18a5053",
+      "slice_result": "Success; no model warnings"
+    },
+    "04_cradle_print_two": {
+      "label": "Cradle with 6 mm deck",
+      "quantity_for_pair": 2,
+      "grams": 193.02418518066406,
+      "seconds": 22742.607421875,
+      "layers": 245,
+      "dimensions_mm": [
+        220.0,
+        156.0,
+        49.0
+      ],
+      "stl_sha256": "a312782a02580221523e697689ddb5f95264e4e85c7ae6b9ec6872ede24820eb",
+      "slice_result": "Success; no model warnings"
+    },
+    "05_guided_fan_cassette_print_two": {
+      "label": "Guided fan cassette",
+      "quantity_for_pair": 2,
+      "grams": 102.59551239013672,
+      "seconds": 10256.333984375,
+      "layers": 195,
+      "dimensions_mm": [
+        166.0,
+        154.0,
+        39.0
+      ],
+      "stl_sha256": "0f3efcd1db02bf0ba78963a2f25b00e0f9a3ef7f575dbbddf0bc272932815b11",
+      "slice_result": "Success; no model warnings"
+    },
+    "06_inlet_guard_print_two": {
+      "label": "Inlet guard",
+      "quantity_for_pair": 2,
+      "grams": 28.92047882080078,
+      "seconds": 3616.585205078125,
+      "layers": 42,
+      "dimensions_mm": [
+        132.0,
+        132.0,
+        8.399999618530273
+      ],
+      "stl_sha256": "82dab778abb435c7820d366b3602cafd670c781824d4c61c456243c1e1d9b8e9",
+      "slice_result": "Success; no model warnings"
+    },
+    "07_top_retainer_print_two": {
+      "label": "Top retainer",
+      "quantity_for_pair": 2,
+      "grams": 104.2694091796875,
+      "seconds": 13014.59375,
+      "layers": 322,
+      "dimensions_mm": [
+        216.0,
+        159.0,
+        64.5
+      ],
+      "stl_sha256": "20a71bab44db8aa66cccd144ec226d6f22b0f71ee4316aa51b93896e015c9718",
+      "slice_result": "Success; no model warnings"
+    }
+  },
+  "two_complete_wall_docks_excluding_coupons": {
+    "grams": 2580.925018310547,
+    "seconds": 294610.97509765625
+  },
+  "one_set_of_four_coupons": {
+    "grams": 26.86043095588684,
+    "seconds": 4969.215881347656
+  },
+  "two_complete_wall_docks_and_coupons": {
+    "grams": 2607.7854492664337,
+    "seconds": 299580.1909790039
+  },
+  "estimate_scope": "One copy of each unique STL sliced separately; quantities then multiplied. Batching changes repeated startup overhead. Actual material profiles and printer conditions change estimates.",
+  "machine_template_note": "The original bundled H2S end template logs the known T65535 sentinel during G-code analysis. All model slicing returned Success with no model warnings; executable G-code is not supplied."
+}
